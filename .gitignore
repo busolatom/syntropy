@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.local
+.env.production
+.env*.local
+.next/
+ToDo.md
+package-lock.json
+pnpm-lock.yaml
+pnpm-lock.yaml.*
